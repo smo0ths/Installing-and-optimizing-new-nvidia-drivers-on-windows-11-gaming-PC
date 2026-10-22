@@ -119,8 +119,8 @@
 * what i currently use in _GLOBAL_DRIVER_PROFILE (Base Profile)
 * Manually update DLSS (all .dll files in games)
 * DLSS - Forced Preset Letter > Preset K or M
-* DLSS-FG - Forced Preset Letter > Preset B (test)
-* DLSS-RR - Forced Preset Letter > Preset F (test)
+* DLSS-FG - Forced Preset Letter > Preset C or B
+* DLSS-RR - Forced Preset Letter > Preset F (if v310.7.129+)
 * rBAR - Enable > Enabled (rebar can cause games to stutter/lag randomly/crash and run slow so test per-game)
 * Apply changes
 #
@@ -130,8 +130,8 @@
 * DLSS 4.0 (transformer gen1): K(default)
 * DLSS 3.5 (transformer gen0): E(default)>J>D
 * DLSS 3.5 (CNN): C(default)>B>A
-* Ray Reconstruction (gen1/gen2): F(4.5 transformer)>E(default/transformer)>D(transformer) C>B>A(CNN) J(variant)
-* Frame Generation (transformer gen1.5/gen2): B(Newer model)>A(default)
+* Ray Reconstruction (gen1/gen2): F(4.5 transformer/v310.7.129+)>E(default/transformer)>D(transformer) C>B>A(CNN)
+* Frame Generation (transformer gen1.5/gen2): C(for performance)>B(UI quality)>A(default)
 #
 * update your DLSS files manualy from [streamline-sdk-v#.#.#\bin\x64](https://github.com/NVIDIA-RTX/Streamline/releases) (devs dont do it and idk what nvidia is doing)
 * [NVIDIA/DLSS/releases](https://github.com/NVIDIA/DLSS/releases)
@@ -269,21 +269,6 @@
 #
 * rtss > setup > enable framerate limiter > choose (if using)
 * rtss > set fraterate limit
----
----
----
-## 🟩 NVIDIA App/FrameView App:
-* NVIDIA App (Alt+Z)
-* uses ~256mb of vram when open on home screen, 100mb vram in graphics, little more ram few more exes
-* requires "nvcontainer.exe" and/or "NVIDIA app.exe" internet telemetry to work, then you can block it (restart app for it to work)
-* run Autoruns and uncheck \NVIDIA app SelfUpdate_{}
-* run Autoruns and uncheck nvvad_WaveExtensible (nvvad64v.sys,NVIDIA Virtual Audio Device)
-#
-* FrameView App for overlay (uses modified PresentMon)
-* NVIDIA Overlay.exe(s) run at higher priority
-* FvSvc (nvfvsdksvc_x64.exe,FrameViewSDK) allows statistics overlay
-#
-* you can also just install FrameView App by itself its lightweight
 ---
 ---
 ---
@@ -636,6 +621,21 @@ ForEach-Object {
 * 2560x1440 use 58%,67%,70%,77% for performance
 * 3328x1872 use 50%,58%,67%,70%,77% for performance
 * 3840x2160 use 33%,50%,58%,67%,70%,77% for performance
+---
+---
+---
+## 🟩 NVIDIA App/FrameView App:
+* NVIDIA App (Alt+Z)
+* uses ~256mb of vram when open on home screen, 100mb vram in graphics, little more ram few more exes
+* requires "nvcontainer.exe" and/or "NVIDIA app.exe" internet telemetry to work, then you can block it (restart app for it to work)
+* run Autoruns and uncheck \NVIDIA app SelfUpdate_{}
+* run Autoruns and uncheck nvvad_WaveExtensible (nvvad64v.sys,NVIDIA Virtual Audio Device)
+#
+* FrameView App for overlay (uses modified PresentMon)
+* NVIDIA Overlay.exe(s) run at higher priority
+* FvSvc (nvfvsdksvc_x64.exe,FrameViewSDK) allows statistics overlay
+#
+* you can also just install FrameView App by itself its lightweight
 ---
 ---
 ---
