@@ -118,9 +118,10 @@
 #
 * what i currently use in _GLOBAL_DRIVER_PROFILE (Base Profile)
 * Manually update DLSS (all .dll files in games)
-* DLSS - Forced Preset Letter > Preset K or M
+* mixing Preset K(DLSS) with Preset C(DLSS-FG) can cause crashes i found on DLSS v310.9.16.0 (carefull mixing things)
+* DLSS - Forced Preset Letter > n/a
 * DLSS-FG - Forced Preset Letter > Preset C or B
-* DLSS-RR - Forced Preset Letter > Preset F (if v310.7.129+)
+* DLSS-RR - Forced Preset Letter > Preset F (if v310.7.129+ or using)
 * rBAR - Enable > Enabled (rebar can cause games to stutter/lag randomly/crash and run slow so test per-game)
 * Apply changes
 #
@@ -639,8 +640,9 @@ ForEach-Object {
 ---
 ---
 ---
-## 🟩 other
+## 🟩 other random ect stuff things
 * same drive for windows/cache/games/ect i've found to be better
 * RamDisk is still a thing that could be utilized
 * m.2's have drivers
 * update Chipset Device Software drivers [intel Chipset INF Utility](https://www.intel.com/content/www/us/en/download/19347/chipset-inf-utility.html)
+* never use cables that didn't come with your PSU, if you do check pin layout thoroughly, this can kill things don't ask me why i know rip SSD
